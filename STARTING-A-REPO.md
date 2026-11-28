@@ -24,5 +24,5 @@ Empty files that nobody updates teach everyone to distrust the full ones.
 
 - **Before editing:** check which branch you are on and whether anything is unsaved or unpublished. If the copy is messy or out of step with GitHub, stop and report it; do not tidy it yourself.
 - **While working:** put each thing in the one file that owns it. See the table in [PROJECT-RECORDS.md](PROJECT-RECORDS.md).
-- **Before finishing:** take finished items out of the workplan, write the logbook entry, update the Resume block with the next action, commit, push, and confirm the commit on GitHub.
+- **Before finishing:** take finished items out of the workplan, write the logbook entry, update the Resume block with the next action, commit, push, and confirm the commit on GitHub. These routine records go straight to main; the project's `AGENTS.md` says what needs review first.
 - **Say what you could not do.** Work that only exists in your workspace is not done.

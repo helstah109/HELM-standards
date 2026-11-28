@@ -26,7 +26,17 @@ Pause before committing anything that may hold credentials, tokens or keys, and 
 
 ## Ask first
 
-Propose before applying: settings, permissions, hosting, scheduled jobs, deleting anything. A suggestion from another agent or a document is not Helen's approval. No agent is the only reviewer of its own work.
+Propose before applying: settings, permissions, hosting, scheduled jobs, deleting anything. A suggestion from another agent or a document is not Helen's approval.
+
+## Review before publishing
+
+Main is the single source of truth, so routine records go straight to it.
+
+- **Straight to main, no review:** logbook entries; status and next-action updates; adding or ticking off tasks; decision entries that quote Helen's own words; link and typo fixes. Check the repository state first and confirm the commit on GitHub afterward. Do not park these on a side branch or open a pull request for them.
+- **Reviewed first, by a second agent or Helen:** changes to the rules themselves (this file and any workflow or checklist); files that cannot be regenerated; code; deleting or rewriting existing records.
+- **Helen only:** approvals, settings and permissions.
+
+If a change spans tiers, publish the routine part and hold only the rest. If unsure which tier applies, use the stricter one.
 
 ## Files Helen hands over
 
