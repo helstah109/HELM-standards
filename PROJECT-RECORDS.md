@@ -1,5 +1,7 @@
 # Project records — what each file is for
 
+Before you start work, read Helen's one thing: ONE-THING.md in her private command center. Change it only when Helen sets or confirms it. If you cannot open it, say so.
+
 | Job | File | One-line rule |
 |---|---|---|
 | Front door | `00-CODE_Brief.md` | Opens with a **Resume block**: the one next action, kept current. |

@@ -6,6 +6,8 @@ Canonical instructions for every agent working in this repository. `CLAUDE.md` c
 
 Follow the shared standards at https://github.com/helstah109/HELM-standards : Project Records and File Naming. Read the current version when starting work. If you cannot open them, say so in your report, keep following the rules in this file and do not claim compliance with what you could not read. Project-specific additions and exceptions live in this file.
 
+Before you start work, read Helen's one thing: ONE-THING.md in her private command center. Change it only when Helen sets or confirms it. If you cannot open it, say so.
+
 ## This project
 
 _What this repo is the home for, what it is not, and any exceptions to the standards with the reason._
